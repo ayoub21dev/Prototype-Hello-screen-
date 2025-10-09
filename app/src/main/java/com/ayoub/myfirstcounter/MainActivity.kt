@@ -15,6 +15,4 @@ class MainActivity : ComponentActivity(){
         setContent { MaterialTheme { FirstNameScreen() } }
     }
 
-
-
 }

@@ -9,11 +9,11 @@ import androidx.compose.ui.unit.dp
 import com.ayoub.myfirstcounter.Person
 
 
-val persons = mutableStateListOf<Person>()
 
 
 @Composable
 fun FirstNameScreen() {
+    val persons = rememberSaveable { mutableStateListOf<Person>() }
     var text by rememberSaveable { mutableStateOf("") }
 
 
@@ -38,7 +38,7 @@ fun FirstNameScreen() {
             Button(onClick = {
                 if(text.isNotBlank()) {
                     persons.add(Person(text))
-                    text = "" //clear input
+                    text = ""
                 }
             }) {
                 Text("Add")
