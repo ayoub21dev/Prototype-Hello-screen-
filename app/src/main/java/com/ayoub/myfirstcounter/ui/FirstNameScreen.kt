@@ -3,6 +3,7 @@ package com.ayoub.myfirstcounter.ui
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.ayoub.myfirstcounter.Person
@@ -13,7 +14,7 @@ val persons = mutableStateListOf<Person>()
 
 @Composable
 fun FirstNameScreen() {
-    var text by remember { mutableStateOf("") }
+    var text by rememberSaveable { mutableStateOf("") }
 
 
     Column (
